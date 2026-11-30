@@ -1,0 +1,128 @@
+﻿{
+  "population_over_time": [
+    {"year": 2015, "population": 1023620},
+    {"year": 2016, "population": 1049825},
+    {"year": 2017, "population": 1073497},
+    {"year": 2018, "population": 1093379},
+    {"year": 2019, "population": 1114114},
+    {"year": 2020, "population": 1130903},
+    {"year": 2021, "population": 1153051},
+    {"year": 2022, "population": 1173034},
+    {"year": 2023, "population": 1200630},
+    {"year": 2024, "population": 1229475},
+    {"year": 2025, "population": 1257235}
+  ],
+
+  "population_growth_percent": [
+    {"year": 2015, "north_carolina": 0.00, "wake_county": 0.00},
+    {"year": 2016, "north_carolina": 1.11, "wake_county": 2.56},
+    {"year": 2017, "north_carolina": 2.11, "wake_county": 4.87},
+    {"year": 2018, "north_carolina": 3.13, "wake_county": 6.81},
+    {"year": 2019, "north_carolina": 4.09, "wake_county": 8.84},
+    {"year": 2020, "north_carolina": 4.90, "wake_county": 10.48},
+    {"year": 2021, "north_carolina": 6.05, "wake_county": 12.64},
+    {"year": 2022, "north_carolina": 7.46, "wake_county": 14.60},
+    {"year": 2023, "north_carolina": 9.13, "wake_county": 17.29},
+    {"year": 2024, "north_carolina": 10.94, "wake_county": 20.11},
+    {"year": 2025, "north_carolina": 12.40, "wake_county": 22.82}
+  ],
+
+  "household_size_distribution": [
+    {"household_size": "1 Person", "2014": 95528, "2024": 123818},
+    {"household_size": "2 People", "2014": 114124, "2024": 160321},
+    {"household_size": "3 People", "2014": 60858, "2024": 75184},
+    {"household_size": "4 People", "2014": 54062, "2024": 64691},
+    {"household_size": "5 People", "2014": 20572, "2024": 25460},
+    {"household_size": "6 People", "2014": 6962, "2024": 7632},
+    {"household_size": "7+ People", "2014": 3541, "2024": 3069}
+  ],
+
+  "households_by_race_ethnicity": {
+    "asian": 33593,
+    "black": 88430,
+    "hispanic_latino": 38091,
+    "american_indian_alaska_native": 1005,
+    "other": 47641,
+    "native_hawaiian_pacific_islander": 151,
+    "white": 283141
+  },
+
+  "population_by_age": [
+    {
+      "year": 2014,
+      "under_18": 242832,
+      "age_18_24": 90988,
+      "age_25_35": 142296,
+      "age_35_64": 388187,
+      "age_65_plus": 88210
+    },
+    {
+      "year": 2019,
+      "under_18": 258475,
+      "age_18_24": 97544,
+      "age_25_35": 157847,
+      "age_35_64": 434834,
+      "age_65_plus": 120379
+    },
+    {
+      "year": 2024,
+      "under_18": 271179,
+      "age_18_24": 104796,
+      "age_25_35": 172434,
+      "age_35_64": 478324,
+      "age_65_plus": 151920
+    }
+  ],
+
+  "median_household_income": [
+    {"year": 2014, "north_carolina": 46693, "wake_county": 66579},
+    {"year": 2015, "north_carolina": 46868, "wake_county": 67309},
+    {"year": 2016, "north_carolina": 48256, "wake_county": 70620},
+    {"year": 2017, "north_carolina": 50320, "wake_county": 73577},
+    {"year": 2018, "north_carolina": 52413, "wake_county": 76956},
+    {"year": 2019, "north_carolina": 54602, "wake_county": 80591},
+    {"year": 2020, "north_carolina": 56642, "wake_county": 83567},
+    {"year": 2021, "north_carolina": 60516, "wake_county": 88471},
+    {"year": 2022, "north_carolina": 66186, "wake_county": 96734},
+    {"year": 2023, "north_carolina": 69904, "wake_county": 101763},
+    {"year": 2024, "north_carolina": 72388, "wake_county": 105768}
+  ],
+
+  "household_income_distribution_percent": [
+    {"income_range": "<$20K", "2014": 11.94, "2024": 7.06},
+    {"income_range": "$20K-$34K", "2014": 12.63, "2024": 6.89},
+    {"income_range": "$35K-$49K", "2014": 12.80, "2024": 8.34},
+    {"income_range": "$50K-$74K", "2014": 17.86, "2024": 13.47},
+    {"income_range": "$75K-$99K", "2014": 13.23, "2024": 11.76},
+    {"income_range": "$100K-$149K", "2014": 16.73, "2024": 19.14},
+    {"income_range": "$150K+", "2014": 14.80, "2024": 33.34}
+  ],
+
+  "households_by_income_and_tenure_percent": [
+    {"income_range": "<$20K", "owners": 2.73, "renters": 4.33},
+    {"income_range": "$20K-$35K", "owners": 2.73, "renters": 4.17},
+    {"income_range": "$35K-$50K", "owners": 3.65, "renters": 4.69},
+    {"income_range": "$50K-$75K", "owners": 6.56, "renters": 6.91},
+    {"income_range": "$75K-$100K", "owners": 6.42, "renters": 5.33},
+    {"income_range": "$100K-$150K", "owners": 13.34, "renters": 5.80},
+    {"income_range": ">$150K", "owners": 28.69, "renters": 4.65}
+  ],
+
+  "net_change_households_by_income_band": [
+    {"income_range": "<$20K", "net_change": -9976},
+    {"income_range": "$20K-$35K", "net_change": -13200},
+    {"income_range": "$35K-$50K", "net_change": -7177},
+    {"income_range": "$50K-$75K", "net_change": -1531},
+    {"income_range": "$75K-$100K", "net_change": 7043},
+    {"income_range": "$100K-$150K", "net_change": 28585},
+    {"income_range": "$150K+", "net_change": 100784}
+  ],
+
+  "educational_attainment_percent": [
+    {"education_level": "Less than High School Diploma", "2014": 8.10, "2024": 5.96},
+    {"education_level": "High School Diploma or Higher", "2014": 91.90, "2024": 94.04},
+    {"education_level": "Some College or Higher", "2014": 75.12, "2024": 79.76},
+    {"education_level": "Bachelor's Degree or Higher", "2014": 48.27, "2024": 57.16},
+    {"education_level": "Graduate Degree or Higher", "2014": 17.09, "2024": 23.38}
+  ]
+}

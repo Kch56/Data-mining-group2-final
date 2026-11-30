@@ -1,0 +1,133 @@
+﻿{
+  "housing_stock_growth_percent": [
+    {"year": 2013, "north_carolina": 0.00, "wake_county": 0.00},
+    {"year": 2014, "north_carolina": 0.84, "wake_county": 1.85},
+    {"year": 2015, "north_carolina": 1.57, "wake_county": 3.90},
+    {"year": 2016, "north_carolina": 2.41, "wake_county": 6.12},
+    {"year": 2017, "north_carolina": 3.97, "wake_county": 8.88},
+    {"year": 2018, "north_carolina": 5.15, "wake_county": 11.47},
+    {"year": 2019, "north_carolina": 6.39, "wake_county": 14.15},
+    {"year": 2020, "north_carolina": 7.77, "wake_county": 16.84},
+    {"year": 2021, "north_carolina": 7.47, "wake_county": 20.27},
+    {"year": 2022, "north_carolina": 8.99, "wake_county": 23.46},
+    {"year": 2023, "north_carolina": 10.72, "wake_county": 27.49}
+  ],
+
+  "residential_building_permits": [
+    {"year": 2014, "single_family": 6158, "multifamily": 3967},
+    {"year": 2015, "single_family": 6796, "multifamily": 3293},
+    {"year": 2016, "single_family": 6987, "multifamily": 4063},
+    {"year": 2017, "single_family": 7913, "multifamily": 3422},
+    {"year": 2018, "single_family": 7947, "multifamily": 4717},
+    {"year": 2019, "single_family": 7585, "multifamily": 2166},
+    {"year": 2020, "single_family": 8337, "multifamily": 4261},
+    {"year": 2021, "single_family": 9566, "multifamily": 7422},
+    {"year": 2022, "single_family": 8881, "multifamily": 9080},
+    {"year": 2023, "single_family": 9114, "multifamily": 8275},
+    {"year": 2024, "single_family": 9620, "multifamily": 5628}
+  ],
+
+  "vacant_housing_available_percent": [
+    {"year": 2014, "north_carolina": 4.06, "wake_county": 3.58},
+    {"year": 2015, "north_carolina": 3.81, "wake_county": 3.12},
+    {"year": 2016, "north_carolina": 3.62, "wake_county": 2.83},
+    {"year": 2017, "north_carolina": 3.49, "wake_county": 2.82},
+    {"year": 2018, "north_carolina": 3.36, "wake_county": 2.81},
+    {"year": 2019, "north_carolina": 3.22, "wake_county": 2.74},
+    {"year": 2020, "north_carolina": 3.07, "wake_county": 2.77},
+    {"year": 2021, "north_carolina": 2.99, "wake_county": 2.87},
+    {"year": 2022, "north_carolina": 3.00, "wake_county": 3.77},
+    {"year": 2023, "north_carolina": 2.96, "wake_county": 3.85},
+    {"year": 2024, "north_carolina": 3.01, "wake_county": 3.72}
+  ],
+
+  "housing_inventory": {
+    "all_homes": 496047,
+    "occupied_homes": 460175,
+    "vacant_homes": 35872,
+    "owner_occupied_homes": 295069,
+    "renter_occupied_homes": 165106
+  },
+
+  "owner_occupied_housing_by_typology_percent": {
+    "north_carolina": {
+      "single_family_detached": 83.45,
+      "townhome": 4.53,
+      "apartment_2_9_units": 1.03,
+      "apartment_10_49_units": 0.49,
+      "apartment_50_plus_units": 0.23,
+      "mobile_home_rv_other": 10.26
+    },
+    "wake_county": {
+      "single_family_detached": 83.85,
+      "townhome": 11.52,
+      "apartment_2_9_units": 0.91,
+      "apartment_10_49_units": 0.90,
+      "apartment_50_plus_units": 0.31,
+      "mobile_home_rv_other": 2.51
+    }
+  },
+
+  "renter_occupied_housing_by_typology_percent": {
+    "north_carolina": {
+      "single_family_detached": 32.05,
+      "townhome": 5.85,
+      "apartment_2_9_units": 23.10,
+      "apartment_10_49_units": 19.23,
+      "apartment_50_plus_units": 8.68,
+      "mobile_home_rv_other": 11.08
+    },
+    "wake_county": {
+      "single_family_detached": 19.23,
+      "townhome": 11.58,
+      "apartment_2_9_units": 21.62,
+      "apartment_10_49_units": 28.21,
+      "apartment_50_plus_units": 16.37,
+      "mobile_home_rv_other": 2.99
+    }
+  },
+
+  "rental_housing_supply_vs_demand": [
+    {
+      "income_threshold": "<$20K",
+      "renter_households": 19938,
+      "affordable_rental_homes": 3164,
+      "deficit_surplus": -16774
+    },
+    {
+      "income_threshold": "<$35K",
+      "renter_households": 39111,
+      "affordable_rental_homes": 13074,
+      "deficit_surplus": -26037
+    },
+    {
+      "income_threshold": "<$50K",
+      "renter_households": 60690,
+      "affordable_rental_homes": 36222,
+      "deficit_surplus": -24468
+    },
+    {
+      "income_threshold": "<$75K",
+      "renter_households": 92483,
+      "affordable_rental_homes": 95808,
+      "deficit_surplus": 3325
+    },
+    {
+      "income_threshold": "<$100K",
+      "renter_households": 117033,
+      "affordable_rental_homes": 148765,
+      "deficit_surplus": 31732
+    },
+    {
+      "income_threshold": "<$150K",
+      "renter_households": 143714,
+      "affordable_rental_homes": 158495,
+      "deficit_surplus": 14781
+    }
+  ],
+
+  "local_affordable_housing_production": {
+    "homes_created_or_preserved": 5509,
+    "period": "2019-2025"
+  }
+}

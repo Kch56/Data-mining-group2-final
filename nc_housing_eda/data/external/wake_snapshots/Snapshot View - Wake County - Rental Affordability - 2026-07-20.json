@@ -1,0 +1,182 @@
+﻿{
+  "median_rent": [
+    {"year": 2015, "north_carolina": 797, "wake_county": 1104},
+    {"year": 2016, "north_carolina": 816, "wake_county": 1132},
+    {"year": 2017, "north_carolina": 844, "wake_county": 1176},
+    {"year": 2018, "north_carolina": 877, "wake_county": 1220},
+    {"year": 2019, "north_carolina": 907, "wake_county": 1273},
+    {"year": 2020, "north_carolina": 932, "wake_county": 1312},
+    {"year": 2021, "north_carolina": 988, "wake_county": 1535},
+    {"year": 2022, "north_carolina": 1093, "wake_county": 1634},
+    {"year": 2023, "north_carolina": 1162, "wake_county": 1641},
+    {"year": 2024, "north_carolina": 1228, "wake_county": 1648}
+  ],
+
+  "rental_housing_deficit_surplus_by_income": [
+    {
+      "income_threshold": "<$20K",
+      "housing_balance": -16774,
+      "status": "deficit"
+    },
+    {
+      "income_threshold": "<$35K",
+      "housing_balance": -26037,
+      "status": "deficit"
+    },
+    {
+      "income_threshold": "<$50K",
+      "housing_balance": -24468,
+      "status": "deficit"
+    },
+    {
+      "income_threshold": "<$75K",
+      "housing_balance": 3325,
+      "status": "surplus"
+    },
+    {
+      "income_threshold": "<$100K",
+      "housing_balance": 31732,
+      "status": "surplus"
+    },
+    {
+      "income_threshold": "<$150K",
+      "housing_balance": 14781,
+      "status": "surplus"
+    }
+  ],
+
+  "affordable_rental_homes_per_100_renter_households": [
+    {"income_threshold": "<$20K", "homes_per_100_households": 16},
+    {"income_threshold": "<$35K", "homes_per_100_households": 33},
+    {"income_threshold": "<$50K", "homes_per_100_households": 60},
+    {"income_threshold": "<$75K", "homes_per_100_households": 104},
+    {"income_threshold": "<$100K", "homes_per_100_households": 127},
+    {"income_threshold": "<$150K", "homes_per_100_households": 110}
+  ],
+
+  "renter_cost_burden_rate": [
+    {
+      "year": 2019,
+      "cost_burdened_percent": 24.14,
+      "severely_cost_burdened_percent": 19.02
+    },
+    {
+      "year": 2024,
+      "cost_burdened_percent": 26.32,
+      "severely_cost_burdened_percent": 21.97
+    }
+  ],
+
+  "renter_cost_burden_rate_by_income": [
+    {
+      "income_range": "<$20K",
+      "2014": 93.43,
+      "2019": 90.98,
+      "2024": 96.00
+    },
+    {
+      "income_range": "$20K-$35K",
+      "2014": 80.41,
+      "2019": 89.36,
+      "2024": 94.69
+    },
+    {
+      "income_range": "$35K-$50K",
+      "2014": 34.51,
+      "2019": 55.52,
+      "2024": 88.85
+    },
+    {
+      "income_range": "$50K-$75K",
+      "2014": 9.75,
+      "2019": 19.21,
+      "2024": 55.79
+    },
+    {
+      "income_range": "$75K-$100K",
+      "2014": 2.66,
+      "2019": 2.97,
+      "2024": 20.76
+    },
+    {
+      "income_range": "$100K+",
+      "2014": 1.15,
+      "2019": 1.04,
+      "2024": 4.06
+    }
+  ],
+
+  "median_rent_vs_affordable_rent_by_education": {
+    "year": 2023,
+    "median_rent": 1652,
+    "affordable_rent_by_education": {
+      "no_high_school_diploma": 771.225,
+      "high_school_diploma": 1014.6,
+      "college_degree": 2013.775,
+      "graduate_school_degree": 2321.05
+    }
+  },
+
+  "income_required_vs_actual_renter_income": [
+    {
+      "year": 2015,
+      "median_renter_income": 40068,
+      "income_required_for_median_rent": 44160,
+      "affordability_gap": -4092
+    },
+    {
+      "year": 2016,
+      "median_renter_income": 42431,
+      "income_required_for_median_rent": 45280,
+      "affordability_gap": -2849
+    },
+    {
+      "year": 2017,
+      "median_renter_income": 44819,
+      "income_required_for_median_rent": 47040,
+      "affordability_gap": -2221
+    },
+    {
+      "year": 2018,
+      "median_renter_income": 46981,
+      "income_required_for_median_rent": 48800,
+      "affordability_gap": -1819
+    },
+    {
+      "year": 2019,
+      "median_renter_income": 49439,
+      "income_required_for_median_rent": 50920,
+      "affordability_gap": -1481
+    },
+    {
+      "year": 2020,
+      "median_renter_income": 51200,
+      "income_required_for_median_rent": 52480,
+      "affordability_gap": -1280
+    },
+    {
+      "year": 2021,
+      "median_renter_income": 53128,
+      "income_required_for_median_rent": 61400,
+      "affordability_gap": -8272
+    },
+    {
+      "year": 2022,
+      "median_renter_income": 57972,
+      "income_required_for_median_rent": 65360,
+      "affordability_gap": -7388
+    },
+    {
+      "year": 2023,
+      "median_renter_income": 61376,
+      "income_required_for_median_rent": 65640,
+      "affordability_gap": -4264
+    },
+    {
+      "year": 2024,
+      "median_renter_income": 65172,
+      "income_required_for_median_rent": 65920,
+      "affordability_gap": -748
+    }
+  ]
+}

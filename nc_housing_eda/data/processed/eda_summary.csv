@@ -1,0 +1,11 @@
+,0
+County-month eviction observations,19200
+Counties,100
+First eviction month,2010-07-01
+Last eviction month,2026-06-01
+Mecklenburg + Wake observations,384
+Count skewness,5.822
+Top ten counties share of filings,0.6771
+Within-county share of sum of squares,0.0945
+Census data loaded,False
+Models trained,False

@@ -1,0 +1,141 @@
+﻿{
+  "homeownership_rate": [
+    {"year": 2014, "north_carolina": 65.78, "wake_county": 64.88},
+    {"year": 2015, "north_carolina": 65.13, "wake_county": 64.19},
+    {"year": 2016, "north_carolina": 64.78, "wake_county": 63.44},
+    {"year": 2017, "north_carolina": 64.99, "wake_county": 64.09},
+    {"year": 2018, "north_carolina": 65.04, "wake_county": 63.91},
+    {"year": 2019, "north_carolina": 65.21, "wake_county": 63.90},
+    {"year": 2020, "north_carolina": 65.73, "wake_county": 63.88},
+    {"year": 2021, "north_carolina": 65.94, "wake_county": 64.30},
+    {"year": 2022, "north_carolina": 66.21, "wake_county": 64.33},
+    {"year": 2023, "north_carolina": 66.37, "wake_county": 64.43},
+    {"year": 2024, "north_carolina": 66.63, "wake_county": 64.12}
+  ],
+
+  "median_home_value": [
+    {"year": 2014, "north_carolina": 153600, "wake_county": 229200},
+    {"year": 2015, "north_carolina": 154900, "wake_county": 234000},
+    {"year": 2016, "north_carolina": 157100, "wake_county": 241600},
+    {"year": 2017, "north_carolina": 161000, "wake_county": 250700},
+    {"year": 2018, "north_carolina": 165900, "wake_county": 265800},
+    {"year": 2019, "north_carolina": 172500, "wake_county": 281700},
+    {"year": 2020, "north_carolina": 182100, "wake_county": 301600},
+    {"year": 2021, "north_carolina": 197500, "wake_county": 324500},
+    {"year": 2022, "north_carolina": 234900, "wake_county": 385700},
+    {"year": 2023, "north_carolina": 259400, "wake_county": 422800},
+    {"year": 2024, "north_carolina": 288900, "wake_county": 461300}
+  ],
+
+  "owner_cost_burden_by_income": [
+    {
+      "income_range": "<$20K",
+      "2014_severely_cost_burdened": 66.38,
+      "2014_cost_burdened": 17.52,
+      "2019_severely_cost_burdened": 66.58,
+      "2019_cost_burdened": 19.61,
+      "2024_severely_cost_burdened": 80.67,
+      "2024_cost_burdened": 12.72
+    },
+    {
+      "income_range": "$20K-$35K",
+      "2014_severely_cost_burdened": 29.02,
+      "2014_cost_burdened": 30.55,
+      "2019_severely_cost_burdened": 27.92,
+      "2019_cost_burdened": 30.38,
+      "2024_severely_cost_burdened": 39.28,
+      "2024_cost_burdened": 22.79
+    },
+    {
+      "income_range": "$35K-$50K",
+      "2014_severely_cost_burdened": 11.18,
+      "2014_cost_burdened": 40.33,
+      "2019_severely_cost_burdened": 10.64,
+      "2019_cost_burdened": 32.95,
+      "2024_severely_cost_burdened": 19.61,
+      "2024_cost_burdened": 33.71
+    },
+    {
+      "income_range": "$50K-$75K",
+      "2014_severely_cost_burdened": 4.18,
+      "2014_cost_burdened": 22.72,
+      "2019_severely_cost_burdened": 3.26,
+      "2019_cost_burdened": 18.17,
+      "2024_severely_cost_burdened": 7.77,
+      "2024_cost_burdened": 26.61
+    },
+    {
+      "income_range": "$75K-$100K",
+      "2014_severely_cost_burdened": 1.12,
+      "2014_cost_burdened": 9.98,
+      "2019_severely_cost_burdened": 0.80,
+      "2019_cost_burdened": 11.13,
+      "2024_severely_cost_burdened": 1.95,
+      "2024_cost_burdened": 17.60
+    },
+    {
+      "income_range": "$100K-$150K",
+      "2014_severely_cost_burdened": 0.36,
+      "2014_cost_burdened": 4.21,
+      "2019_severely_cost_burdened": 0.38,
+      "2019_cost_burdened": 4.03,
+      "2024_severely_cost_burdened": 0.97,
+      "2024_cost_burdened": 8.67
+    },
+    {
+      "income_range": "$150K+",
+      "2014_severely_cost_burdened": 0.09,
+      "2014_cost_burdened": 1.74,
+      "2019_severely_cost_burdened": 0.07,
+      "2019_cost_burdened": 0.75,
+      "2024_severely_cost_burdened": 0.16,
+      "2024_cost_burdened": 1.66
+    }
+  ],
+
+  "homes_sold_by_price_bracket": [
+    {"price_bracket": "<$250K", "2018": 28.58, "2022": 3.09},
+    {"price_bracket": "$250K-$500K", "2018": 53.77, "2022": 50.10},
+    {"price_bracket": "$500K-$750K", "2018": 12.40, "2022": 32.20},
+    {"price_bracket": "$750K-$1M", "2018": 2.79, "2022": 8.61},
+    {"price_bracket": "$1M-$1.5M", "2018": 0.95, "2022": 4.33},
+    {"price_bracket": "$1.5M+", "2018": 1.51, "2022": 1.67}
+  ],
+
+  "homeownership_rate_by_income": [
+    {"income_range": "<$20K", "north_carolina": 43.62, "wake_county": 38.63},
+    {"income_range": "$20K-$35K", "north_carolina": 53.02, "wake_county": 39.56},
+    {"income_range": "$35K-$50K", "north_carolina": 55.02, "wake_county": 43.75},
+    {"income_range": "$50K-$75K", "north_carolina": 62.45, "wake_county": 48.70},
+    {"income_range": "$75K-$100K", "north_carolina": 69.35, "wake_county": 54.63},
+    {"income_range": "$100K-$150K", "north_carolina": 78.21, "wake_county": 69.71},
+    {"income_range": "$150K+", "north_carolina": 88.49, "wake_county": 86.06}
+  ],
+
+  "homeownership_rate_by_race_ethnicity": [
+    {"race_ethnicity": "Asian", "north_carolina": 67.13, "wake_county": 72.04},
+    {"race_ethnicity": "Black", "north_carolina": 47.50, "wake_county": 45.47},
+    {"race_ethnicity": "Hispanic_Latino", "north_carolina": 52.07, "wake_county": 49.94},
+    {"race_ethnicity": "Other_AIAN_NHPI", "north_carolina": 54.82, "wake_county": 50.98},
+    {"race_ethnicity": "White", "north_carolina": 74.79, "wake_county": 71.40}
+  ],
+
+  "homeowner_vacancy_rate": [
+    {"year": 2014, "north_carolina": 2.44, "wake_county": 1.87},
+    {"year": 2015, "north_carolina": 2.28, "wake_county": 1.67},
+    {"year": 2016, "north_carolina": 2.15, "wake_county": 1.41},
+    {"year": 2017, "north_carolina": 2.04, "wake_county": 1.32},
+    {"year": 2018, "north_carolina": 1.89, "wake_county": 1.13},
+    {"year": 2019, "north_carolina": 1.76, "wake_county": 1.02},
+    {"year": 2020, "north_carolina": 1.55, "wake_county": 0.88},
+    {"year": 2021, "north_carolina": 1.47, "wake_county": 0.78},
+    {"year": 2022, "north_carolina": 1.38, "wake_county": 0.75},
+    {"year": 2023, "north_carolina": 1.31, "wake_county": 0.66},
+    {"year": 2024, "north_carolina": 1.27, "wake_county": 0.60}
+  ],
+
+  "affordable_homeownership_programs": {
+    "homes_created_or_preserved": 168,
+    "period": "2019-2025"
+  }
+}

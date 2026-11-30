@@ -1,0 +1,121 @@
+[
+  {
+    "file": "data/raw/foreclosure/foreclosure-2025.xlsx",
+    "url": "https://www.nccourts.gov/assets/documents/publications/foreclosure-2025.xlsx",
+    "sha256": "ea2a7937074c9b92869c5dc446531bba7f9d0605b738cea33a0301c977666041",
+    "bytes": 1466406,
+    "retrieved": "2026-11-05"
+  },
+  {
+    "file": "data/raw/civil/vcap_issue_filings_order_results_fy25-26.xlsx",
+    "url": "https://www.nccourts.gov/assets/documents/publications/vcap_issue_filings_order_results_fy25-26.xlsx",
+    "sha256": "a5b0195d7dd1127d1400d2c2d1d36bb5d0ddfe765348d3a7595690bc85db09da",
+    "bytes": 12424273,
+    "retrieved": "2026-11-05"
+  },
+  {
+    "file": "data/raw/civil/VCAP_issues.xls",
+    "url": "https://www.nccourts.gov/assets/documents/publications/VCAP_issues.xls",
+    "sha256": "400cf294d9d91cf30e904c06343835e3b40dae28fc3e1dfd4b5ad33eff2e8264",
+    "bytes": 7297024,
+    "retrieved": "2026-11-12"
+  },
+  {
+    "file": "data/raw/civil/vcap_issue_filings_order_results_fy18-19.xlsx",
+    "url": "https://www.nccourts.gov/assets/documents/publications/vcap_issue_filings_order_results_fy18-19.xlsx",
+    "sha256": "48dc2f6c3637042ee3293274078c158d86bbaa385740945a7be2b4ffad6f4489",
+    "bytes": 3567863,
+    "retrieved": "2026-11-05"
+  },
+  {
+    "file": "data/raw/civil/vcap_issue_filings_order_results_fy20-21.xlsx",
+    "url": "https://www.nccourts.gov/assets/documents/publications/vcap_issue_filings_order_results_fy20-21.xlsx",
+    "sha256": "28742ade20fa795af3046410d3e11a44717d3d0f7b3f5d066f7167920ef1ec8b",
+    "bytes": 3455140,
+    "retrieved": "2026-11-05"
+  },
+  {
+    "file": "data/raw/civil/vcap_issue_filings_order_results_fy19-20.xlsx",
+    "url": "https://www.nccourts.gov/assets/documents/publications/vcap_issue_filings_order_results_fy19-20.xlsx",
+    "sha256": "4a348a73dee85b9a66aa0ffd0e2aa9f3fd45fe00696aa3b653b0c5f5ef579297",
+    "bytes": 3484259,
+    "retrieved": "2026-11-05"
+  },
+  {
+    "file": "data/raw/civil/vcap_issue_filings_order_results_fy23-24.xlsx",
+    "url": "https://www.nccourts.gov/assets/documents/publications/vcap_issue_filings_order_results_fy23-24.xlsx",
+    "sha256": "f0b95d8cc5ffaa9487e1e7fa936e72a35e7b57d4a7e0a135ac791fb0a16120ce",
+    "bytes": 5817158,
+    "retrieved": "2026-11-05"
+  },
+  {
+    "file": "data/raw/civil/vcap_issue_filings_order_results_fy15-16.xlsx",
+    "url": "https://www.nccourts.gov/assets/documents/publications/vcap_issue_filings_order_results_fy15-16.xlsx",
+    "sha256": "f8afb10727867e7cea23d01372220874a64ff4505b227f8b711b76c0de379c3d",
+    "bytes": 8256996,
+    "retrieved": "2026-11-05"
+  },
+  {
+    "file": "data/raw/civil/vcap_issue_filings_order_results_fy24-25_0.xlsx",
+    "url": "https://www.nccourts.gov/assets/documents/publications/vcap_issue_filings_order_results_fy24-25_0.xlsx",
+    "sha256": "ee8a4de86345cd43d2e94991a8b59e1ac48b87d19d14c3d310f465c437d9c9df",
+    "bytes": 9772176,
+    "retrieved": "2026-11-05"
+  },
+  {
+    "file": "data/raw/civil/VCAP_issues_fy13-14.xls",
+    "url": "https://www.nccourts.gov/assets/documents/publications/VCAP_issues_fy13-14.xls",
+    "sha256": "d785514714a8e495f96c27aedabae0db2ebe82a8a3a7153eed45aacaa8c03afb",
+    "bytes": 12666880,
+    "retrieved": "2026-11-12"
+  },
+  {
+    "file": "data/raw/civil/vcap_issue_filings_order_results_fy17-18.xlsx",
+    "url": "https://www.nccourts.gov/assets/documents/publications/vcap_issue_filings_order_results_fy17-18.xlsx",
+    "sha256": "dae07486171ffbabca7746d9ecdf56057974e4239fe30d3073b531eb17ee97ee",
+    "bytes": 4912647,
+    "retrieved": "2026-11-05"
+  },
+  {
+    "file": "data/raw/civil/vcap_issue_filings_order_results_fy21-22.xlsx",
+    "url": "https://www.nccourts.gov/assets/documents/publications/vcap_issue_filings_order_results_fy21-22.xlsx",
+    "sha256": "ffc9a7069bce170aa3c51dee884a7376c9b2d4b9687bc9db89b4a39c28d87f8e",
+    "bytes": 3547305,
+    "retrieved": "2026-11-05"
+  },
+  {
+    "file": "data/raw/civil/vcap_issues_fy2014-2015.xlsx",
+    "url": "https://www.nccourts.gov/assets/documents/publications/vcap_issues_fy2014-2015.xlsx",
+    "sha256": "942588eaf3915ef0a4d3318ba565f95527d0599d1f516ca573640cc7ad10b215",
+    "bytes": 7547512,
+    "retrieved": "2026-11-05"
+  },
+  {
+    "file": "data/raw/civil/vcap_issue_filings_order_results_fy22-23_0.xlsx",
+    "url": "https://www.nccourts.gov/assets/documents/publications/vcap_issue_filings_order_results_fy22-23_0.xlsx",
+    "sha256": "09b9466cb008cd43f72631b176ead75becada0657778e3d430f50deebe764b06",
+    "bytes": 4262877,
+    "retrieved": "2026-11-05"
+  },
+  {
+    "file": "data/raw/civil/VCAP_issues_fy11-12.xls",
+    "url": "https://www.nccourts.gov/assets/documents/publications/VCAP_issues_fy11-12.xls",
+    "sha256": "e81f5d2fb2519dfd30093b0db9ce2654d86e6057d1701d756eb6e813f8274573",
+    "bytes": 7808512,
+    "retrieved": "2026-11-12"
+  },
+  {
+    "file": "data/raw/civil/VCAP_issues_fy12-13.xls",
+    "url": "https://www.nccourts.gov/assets/documents/publications/VCAP_issues_fy12-13.xls",
+    "sha256": "df98be0693563c8a4af1df3d180a0feaeecda7bec9ff4674cd59053da4f91c2e",
+    "bytes": 12344320,
+    "retrieved": "2026-11-12"
+  },
+  {
+    "file": "data/raw/civil/vcap_issue_filings_order_results_fy16-17.xlsx",
+    "url": "https://www.nccourts.gov/assets/documents/publications/vcap_issue_filings_order_results_fy16-17.xlsx",
+    "sha256": "32ae29c14bdf7fc33e4877a8358a766a6a139d2abe401f54f5c7c346bfed701d",
+    "bytes": 4906988,
+    "retrieved": "2026-11-05"
+  }
+]
